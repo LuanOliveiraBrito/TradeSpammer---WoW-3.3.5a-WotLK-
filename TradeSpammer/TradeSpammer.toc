@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: |cff00ff00Trade Spammer|r
+## Notes: Auto-spam Trade Chat + Whisper alerts with Windows notification via screenshot signal
+## Author: Luan
+## Version: 2.0
+## SavedVariables: TRADESPAMMER_CONFIG
+## SavedVariablesPerCharacter: TRADESPAMMER_CHAR
+TradeSpammer.lua
+TradeSpammerGUI.lua
+TradeSpammerMinimap.lua
